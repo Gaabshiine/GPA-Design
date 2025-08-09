@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Transcript</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Times New Roman';
+            font-size: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .header img {
+            width: 130px;
+        }
+
+        .header .info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header .info-left,
+        .header .info-right {
+            text-align: left;
+        }
+
+
+        .header h2 {
+            margin: 0;
+            font-size: 18px;
+            color: #006400;
+            font-weight: bold;
+        }
+
+        .header h4 {
+            margin: 0;
+            font-size: 14px;
+            color: #006400;
+        }
+
+        .transcript-title {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #000;
+        }
+
+        .table-container {
+            margin-top: 20px;
+        }
+
+        .table thead th {
+            text-align: center;
+            font-size: 16px;
+            border: 1px solid #000;
+        }
+
+        .table tbody td {
+            text-align: center;
+            font-size: 15px;
+            border: 1px solid #000;
+        }
+
+        /* ✅ Correct selector for Course Title column */
+        .table-container .col-6 table tbody td:nth-child(2) {
+            text-align: left !important;
+        }
+
+        .table td,
+        .table th {
+            padding: 0.25em
+        }
+
+
+
+        .footer {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 16px;
+    font-family: 'Times New Roman', serif;
+}
+
+
+.signature-label {
+    margin-top: -5px;
+    font-weight: bold;
+}
+
+.contact-box {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.contact-box a {
+    color: #003399;
+    text-decoration: underline;
+}
+
+.double-line {
+    border-top: 4px double #004d4d;
+    margin-bottom: 10px;
+    width: 100%;
+}
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="info">
+                <div class="info-left">
+                    <p><strong>Name:</strong> Fahad Mohamed Abdullahi</p>
+                    <p><strong>Register No.:</strong> 1898</p>
+                    <p><strong>Prog. Started:</strong> September 2019</p>
+                    <p><strong>Prog. Completed:</strong> June 2023</p>
+                </div>
+                <div class="text-center">
+                    <img src="./hormuud.png" alt="University Logo">
+                </div>
+                <div class="info-right text-start">
+                    <p><strong>Faculty:</strong> Computer Science & IT</p>
+                    <p><strong>Department:</strong> Computer Science</p>
+                    <p><strong>Batch No.:</strong> 10</p>
+                    <p><strong>Date of Issue:</strong> 30 July 2023</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Transcript Title -->
+        <div class="transcript-title">ACADEMIC TRANSCRIPT</div>
+
+        <!-- Table Section -->
+        <div class="table-container row">
+            <!-- Year One: First Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year One: First Semester 2019</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+            <!-- Year One: Second Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year One: Second Semester 2020</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Year Two -->
+        <div class="table-container row">
+            <!-- Year Two: First Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Two: First Semester 2020</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Year Two: Second Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Two: Second Semester 2021</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Year Three -->
+        <div class="table-container row">
+            <!-- Year Three: First Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Three: First Semester 2021</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Year Three: Second Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Three: Second Semester 2022</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Year Four -->
+        <div class="table-container row">
+            <!-- Year Four: First Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Four: First Semester 2022</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Year Four: Second Semester -->
+            <div class="col-6">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th colspan="5">Year Four: Second Semester 2023</th>
+                        </tr>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Hrs</th>
+                            <th>Grade</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SLM1111</td>
+                            <td>Islamic Study (Aqeedah)</td>
+                            <td>2</td>
+                            <td>A+</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>ARB1211</td>
+                            <td>Arabic Language I</td>
+                            <td>2</td>
+                            <td>A</td>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <td>ENG1111</td>
+                            <td>Fundamentals of English</td>
+                            <td>3</td>
+                            <td>A-</td>
+                            <td>11.25</td>
+                        </tr>
+                        <tr>
+                            <td>MTH1111</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>10.5</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1111</td>
+                            <td>Intro. to Computer Prog.</td>
+                            <td>3</td>
+                            <td>B</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>CSC1121</td>
+                            <td>Computer Application I</td>
+                            <td>3</td>
+                            <td>A</td>
+                            <td>11.25</td>
+                        </tr>
+                        <!-- Total row -->
+                        <tr>
+                            <td colspan="2"><strong>TOTAL</strong></td>
+                            <td style="text-align: center !important;"><strong style="text-decoration-line: underline;">18</strong></td>
+                            <td></td>
+                            <td><strong style="text-decoration-line: underline;">69.25</strong></td>
+                        </tr>
+                        <!-- GPA row -->
+                        <tr>
+                            <td colspan="5" style="text-align: center;"><strong>Semester 1 GPA: &nbsp; &nbsp;<span style="text-decoration-line: underline;">3.85</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><strong >CGPA: <span style="text-decoration-line: underline;">3.88</span></strong></td>
+                            <td colspan="3" style="text-align: center !important;"><strong >Grade <span style="text-decoration-line: underline;">A</span></strong></td>
+                            
+                  
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Grading System Section -->
+        <div class="table-container">
+            <table class="table table-bordered">
+
+                <tbody>
+                    <tr>
+                        <td rowspan="2" style="padding-top: 28px; font-size: 18px;"><strong>Grading System</strong></td>
+                        <td>A+ = 95-100</td>
+                        <td>A = 90-94</td>
+                        <td>B+ = 85-89</td>
+                        <td>B = 80-84</td>
+                        <td>C+ = 75-79</td>
+                    </tr>
+                    <tr>
+                        <td>C = 70-74</td>
+                        <td>D+ = 65-69</td>
+                        <td>D = 60-64</td>
+                        <td>E = 50-59 </td>
+                        <td>F = < 50 </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- Footer Section -->
+        <div class="footer mt-5 pt-4">
+            <div class="row text-center">
+                <div class="col-6">
+                    
+                    <p class="signature-label" style="border-top: 1px solid #000;">Chief Registrar</p>
+                </div>
+                <div class="col-6">
+                    
+                    <p class="signature-label" style="border-top: 1px solid #000;">Faculty Dean</p>
+                </div>
+            </div>
+
+            <div class="contact-box mt-4 pt-2">
+                <hr class="double-line">
+                <p>
+                    <strong>Tel:</strong> +252-1-852805, +252-1-852860 &nbsp;&nbsp;
+                    <strong>Mobile:</strong> +252-615 77 73 21, +252-615 45 58 88 &nbsp;&nbsp;
+                    <strong>Mogadishu - Somalia.</strong>
+                </p>
+                <p>
+                    <strong>Website:</strong> <a href="http://www.hu.edu.so">www.hu.edu.so</a> &nbsp;&nbsp;
+                    <strong>Email:</strong> <a href="mailto:info@hu.edu.so">info@hu.edu.so</a>
+                </p>
+            </div>
+        </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
